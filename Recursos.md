@@ -59,4 +59,33 @@ Regras para adição de dados:
 
    Para cadastrar uma nova entidade relacionada, basta informar os novos `_id` e `_nome`. 
 
-   Se o `_id` informado corresponder a uma entidade já cadastrada e `_nome` informado for diferente do nome da entidade cadastrada, será retornado um erro.
+   Se o `_id` informado corresponder a uma entidade já cadastrada e `_nome` informado for diferente do nome da entidade cadastrada, será retornado um erro conforme exemplo abaixo.
+
+   __Corpo da requisição__
+   ```
+   {
+     "longitude": "-46550164",
+     "latitude": "-23558733",
+     "setor_censitario": "355030885000091",
+     "area_ponderacao": "3550308005040",
+     "distrito_id": 87,
+     "distrito_nome": "TESTE",
+     "subprefeitura_id": 26,
+     "regiao_5": "Leste",
+     "regiao_8": "Leste 1",
+     "nome": "V. FORMOSA",
+     "registro": "4041-0",
+     "logradouro": "RUA MARAGOJIPE",
+     "numero": "S/N",
+     "bairro": "VL FORMOSA",
+     "referencia": "TV RUA PRETORIA"
+   }
+   ```
+
+   __Corpo da resposta__
+   ```
+   {
+     "status": 500,
+     "message": "Já existe distrito código 87 com nome diferente do informado"
+   }
+   ```
