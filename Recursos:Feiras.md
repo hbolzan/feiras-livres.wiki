@@ -64,7 +64,11 @@ Regras para adição de dados:
 ### Nova feira com id definido
 Neste exemplo, os nomes de distrito e subprefeitura não são informados porque já existem nas respectivas tabelas relacionadas.
 
-   __Corpo da requisição__
+__Método__: POST
+
+__URL__: `/api/v1.0/feiras/`
+
+__Corpo da requisição__
    ```
    {
      "id": 2001,
@@ -85,7 +89,7 @@ Neste exemplo, os nomes de distrito e subprefeitura não são informados porque 
    }
    ```
 
-   __Corpo da resposta__
+__Corpo da resposta__
    ```
    {
      "count": 1,
@@ -113,10 +117,16 @@ Neste exemplo, os nomes de distrito e subprefeitura não são informados porque 
    }
    ```
 
+***
+
 ### Adição inválida
 Neste exemplo, é feita uma tentativa de adição de uma feira com um distrito existente, usando um nome diferente.
 
-   __Corpo da requisição__
+__Método__: POST
+
+__URL__: `/api/v1.0/feiras/`
+
+__Corpo da requisição__
    ```
    {
      "longitude": "-46550164",
@@ -137,7 +147,7 @@ Neste exemplo, é feita uma tentativa de adição de uma feira com um distrito e
    }
    ```
 
-   __Corpo da resposta__
+__Corpo da resposta__
    ```
    {
      "status": 500,
