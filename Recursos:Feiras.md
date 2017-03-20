@@ -1,11 +1,10 @@
-# Detalhes e exemplos de uso
+# Recurso /feiras/
 
-## /feiras/
-### URL
+## URL
 ```
 /api/v1.0/feiras/
 ```
-### Método GET
+## Método GET
 Retorna a lista completa de feiras. Os campos normalizados `distrito` e `subprefeitura` são exibidos como `distrito_id`, `distrito_nome`, `subprefeitura_id` e `subprefeitura_nome`.
 
 ```
@@ -40,7 +39,7 @@ Retorna a lista completa de feiras. Os campos normalizados `distrito` e `subpref
 }
 ```
 
-### Método POST
+## Método POST
 Adiciona uma feira. 
 
 * **Request:** Os dados devem ser enviados em formato JSON no corpo do request.
