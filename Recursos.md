@@ -42,8 +42,10 @@ Retorna a lista completa de feiras. Os campos normalizados `distrito` e `subpref
 
 ### Método POST
 Adiciona uma feira. 
-**Request:** Os dados devem ser enviados em formato JSON no corpo do request.
-**Response:** Retorna o registro adicionado (status 200) ou mensagem de erro (status 500).
+
+* **Request:** Os dados devem ser enviados em formato JSON no corpo do request.
+* **Response:** Retorna o registro adicionado (status 200) ou mensagem de erro (status 500).
+
 Regras para adição de dados:
 * O campo `referencia` não é obrigatório.
 * O campo `id` é facultativo. Se não for informado, o registro será adicionado com um id sequencial gerado pelo banco de dados. Se o id for informado, não pode existir na tabela de feiras. Caso já exista um registro com o id informado, a resposta terá status 500 e o seguinte corpo:
@@ -54,5 +56,7 @@ Regras para adição de dados:
    }
    ```
 * Os campos `distrito_nome` e `subprefeitura_nome` não precisam ser informados se os respectivos campos `_id` (`distrito_id` e `subprefeitura_id`) corresponderem a entidades já cadastradas. 
+
    Para cadastrar uma nova entidade relacionada, basta informar os novos `_id` e `_nome`. 
+
    Se o `_id` informado corresponder a uma entidade já cadastrada e `_nome` informado for diferente do nome da entidade cadastrada, será retornado um erro.
