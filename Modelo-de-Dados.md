@@ -1,7 +1,8 @@
-Para a importação da planilha de feiras para o banco de dados, foi feita a normalização de distritos e subprefeituras. Essa normalização foi feita com o objetivo de evitar conflitos entre códigos e descrições dessas entidades durante as operações de inserção e alteração de dados.
+Para a importação da planilha de feiras para o banco de dados, foi feita a normalização de distritos e subprefeituras. Essa normalização foi feita com o objetivo de evitar conflitos entre códigos e descrições dessas entidades durante as operações de inserção e alteração de dados. Para melhor legibilidade, os nomes de campos foram alterados.
 
-Além disso, para melhor legibilidade, os nomes de campos foram alterados. Assim, foram criadas as seguintes tabelas:
+No código, a definição dos modelos de dados é feita em [`feira/models.py`](https://github.com/hbolzan/feiras-livres/blob/master/feira/models.py).
 
+Abaixo, segue a descrição simplificada dos modelos de dados.
 ***
 
 #### distrito
