@@ -52,6 +52,8 @@ __Corpo da resposta__
 }
 ```
 
+***
+
 ### Tentativa de consulta de um id não cadastrado
 
 __Método__: GET
@@ -67,6 +69,8 @@ __Corpo da resposta__
   "message": "O ID solicitado não existe no cadastro de feiras"
 }
 ```
+
+***
 
 ### Exclusão de registro
 
@@ -84,6 +88,7 @@ __Corpo da resposta__
 }
 ```
 
+***
 
 ### Alteração de registro
 
