@@ -1,5 +1,3 @@
-# Modelo de Dados
-
 Para a importação da planilha de feiras para o banco de dados, foi feita a normalização de distritos e subprefeituras. Essa normalização foi feita com o objetivo de evitar conflitos entre códigos e descrições dessas entidades durante as operações de inserção e alteração de dados.
 
 Além disso, para melhor legibilidade, os nomes de campos foram alterados. Assim, foram criadas as seguintes tabelas:
